@@ -1,4 +1,4 @@
-# Arduino-Contro-System
+# Arduino-Control-System
 GA2 Project Report: First-Order Active Low-Pass Filter
 Iviwe Nomzaza
 230452795
