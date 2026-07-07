@@ -6,6 +6,7 @@ Student Parameters:
 R = 210 kOhm
 C = 0.33 μF
 %OS = 10%
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/362260b7-ae9c-43e8-bd81-74d3d4376041" />
 
 Section 1 – Mathematical and Scientific Terms
 1.1 Main Quantities and Variables
